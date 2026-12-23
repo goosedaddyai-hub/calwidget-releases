@@ -1,14 +1,14 @@
 {
- "version": "0.3.7",
+ "version": "0.3.8",
  "minBase": "0.3.0",
  "files": {
   "alert.html": "72f08a4f219fa33a4c425b878206fd3d301d354802b1b7d2864ad50fb58dfd83",
   "alert.js": "efcda2e180112ca3f2162be6dfcaa0292b8f58c7649c4bb5bd01b37edd984e9f",
-  "core.js": "714be2393ba6add89b0231b54d31c443e974ecdca6bbfddbd4752264a48a94c4",
+  "core.js": "83c632ffd3e83d0135c0f992273336bba155dc47b29f9d31bdf2216265708e06",
   "icon.png": "5c13f7f07964e13ac3eb47004b9e20765488aad669c6185a2e1f3dd313e1b3e4",
   "index.html": "84f1f76be608c3ffa0cd268b1ca686102ae8bd02d6b0df2e34d2bbc338407baf",
-  "preload.js": "f5e280408ff7983ff9721ed5bb5b93578b198ee27f7cbcb49188e643bef2d1ec",
-  "renderer.js": "5d7cdcc785ed5dca0b20af609d6e276b3b6803908973e9c55b1ad72e50d9d9dd",
+  "preload.js": "7778339588f81e51c01b7fa7f16cdccba310d2d4aac48956960a7acf3bcf17b9",
+  "renderer.js": "269fc9b84e27af887767520fea2ab1c47b54ea918ab4a8d2f112edab15311656",
   "tray.png": "921b9255a9677280b99f4d29b8538055adff84813a4294c85502f91895c4c120"
  }
 }
