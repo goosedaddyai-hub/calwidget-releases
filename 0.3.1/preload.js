@@ -1,0 +1,12 @@
+const { contextBridge, ipcRenderer } = require('electron');
+contextBridge.exposeInMainWorld('api', {
+  init: () => ipcRenderer.invoke('init'),
+  saveEvents: (l) => ipcRenderer.invoke('saveEvents', l),
+  setCfg: (p) => ipcRenderer.invoke('setCfg', p),
+  testAlarm: () => ipcRenderer.invoke('testAlarm'),
+  closeAlert: () => ipcRenderer.invoke('closeAlert'),
+  resizeTo: (w) => ipcRenderer.send('resizeTo', w),
+  hide: () => ipcRenderer.invoke('hide'),
+  onTone: (f) => ipcRenderer.on('tone', (_e, t) => f(t)),
+  onCfg: (f) => ipcRenderer.on('cfg', (_e, c) => f(c)),
+});
