@@ -1,5 +1,5 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "minBase": "0.3.0",
  "files": {
   "alert.html": "72f08a4f219fa33a4c425b878206fd3d301d354802b1b7d2864ad50fb58dfd83",
@@ -8,7 +8,7 @@
   "core.js": "57666da1e8b05573daf9ffc1a57c19a295b8f45e63cf71592f2cb7b719383a99",
   "hol.json": "abc8afed7ccc036cb8017f16f9a123d92482d22a22a20eb7ef005fb41a614752",
   "icon.png": "5c13f7f07964e13ac3eb47004b9e20765488aad669c6185a2e1f3dd313e1b3e4",
-  "index.html": "591ed0f5ea46cac10e0bccc1fee8a43e779ca8aeaea142ad6ffea62962ad549f",
+  "index.html": "c6f90a3ebc4e5de3f6adb3c66c224311b3d78c9d6db5a0470f4b867133cdf74c",
   "preload.js": "c306c1c1c278a864c9228ded377c83618c268c7022ced1b0c898572bbe049259",
   "renderer.js": "12ab3e396adb4f7b1be2f81b01765ea7afcbd27138dbc58599c89db83112fdf9",
   "tray.png": "921b9255a9677280b99f4d29b8538055adff84813a4294c85502f91895c4c120"
